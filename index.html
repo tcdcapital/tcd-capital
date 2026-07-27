@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TCD Capital</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0d1117;
+color:white;
+padding:25px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+header{
+text-align:center;
+margin-bottom:30px;
+}
+
+header h1{
+font-size:42px;
+color:#00d084;
+}
+
+header p{
+color:#bbb;
+margin-top:10px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:#161b22;
+padding:20px;
+border-radius:12px;
+box-shadow:0 0 10px rgba(0,0,0,.3);
+}
+
+.card h3{
+font-size:16px;
+color:#999;
+}
+
+.value{
+font-size:30px;
+margin-top:10px;
+font-weight:bold;
+color:#00d084;
+}
+
+.chart{
+margin-top:30px;
+background:#161b22;
+padding:20px;
+border-radius:12px;
+}
+
+.bar{
+height:220px;
+display:flex;
+align-items:flex-end;
+gap:10px;
+margin-top:20px;
+}
+
+.bar div{
+flex:1;
+background:#00d084;
+border-radius:5px 5px 0 0;
+}
+
+footer{
+margin-top:40px;
+text-align:center;
+color:#777;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<header>
+<h1>TCD CAPITAL</h1>
+<p>Professional Trading Dashboard</p>
+</header>
+
+<div class="cards">
+
+<div class="card">
+<h3>Balance</h3>
+<div class="value">$10,000</div>
+</div>
+
+<div class="card">
+<h3>Equity</h3>
+<div class="value">$10,458</div>
+</div>
+
+<div class="card">
+<h3>Floating P/L</h3>
+<div class="value">+$458</div>
+</div>
+
+<div class="card">
+<h3>Drawdown</h3>
+<div class="value">4.18%</div>
+</div>
+
+<div class="card">
+<h3>Win Rate</h3>
+<div class="value">73%</div>
+</div>
+
+<div class="card">
+<h3>Profit Factor</h3>
+<div class="value">2.24</div>
+</div>
+
+</div>
+
+<div class="chart">
+
+<h2>Equity Growth</h2>
+
+<div class="bar">
+<div style="height:40%"></div>
+<div style="height:55%"></div>
+<div style="height:70%"></div>
+<div style="height:80%"></div>
+<div style="height:95%"></div>
+<div style="height:100%"></div>
+</div>
+
+</div>
+
+<footer>
+
+© 2026 TCD Capital
+
+</footer>
+
+</div>
+
+</body>
+</html>
